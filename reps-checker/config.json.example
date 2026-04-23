@@ -1,0 +1,10 @@
+{
+  "auth": "DISCORD_USER_OR_BOT_TOKEN_HERE",
+  "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/XXX.0.0.0 Safari/537.36",
+  "props": "base64-encoded-x-super-properties-string-here",
+  "rep_channels": [
+    "123456789012345678",
+    "234567890123456789"
+  ],
+  "chat_webhook": "https://chat.googleapis.com/v1/spaces/XXXX/messages?key=XXXX&token=XXXX"
+}

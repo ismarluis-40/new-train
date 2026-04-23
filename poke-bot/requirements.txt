@@ -1,0 +1,6 @@
+gspread==6.1.4
+google-auth==2.38.0
+oauth2client
+openai
+requests==2.32.3
+python-dotenv==1.0.1
